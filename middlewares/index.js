@@ -1,0 +1,1 @@
+export { default as verifyAuth } from './verify-auth.js'; 
